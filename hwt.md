@@ -1,5 +1,7 @@
 # HWT - Hardware toolkit
 
+Framework for hardware generation and verification.
+
 * License: MIT
 * GIT: https://github.com/Nic30/hwt
 * Internal representation: netlist of statements
