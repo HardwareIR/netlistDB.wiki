@@ -9,7 +9,8 @@ Many problems in HDL synthesis are NP-hard tasks and are also hard to implement.
 
 ## Existing internal representations in different projects
 
+* [[abc]] https://github.com/berkeley-abc/abc
 * [[ICARUS Verilog]] https://github.com/steveicarus/iverilog
-* [[Verilator]] https://www.veripool.org/projects/verilator/wiki/Intro
 * [[FIRRTL]] https://github.com/freechipsproject/firrtl
+* [[Verilator]] https://www.veripool.org/projects/verilator/wiki/Intro
 * [[Yosys]] https://github.com/YosysHQ/yosys
