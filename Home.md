@@ -14,5 +14,6 @@ Many problems in HDL synthesis are NP-hard tasks and efficient heuristic are als
 * [[hwt]] https://github.com/Nic30/hwt
 * [[ICARUS Verilog]] https://github.com/steveicarus/iverilog
 * [[MyHdl]] https://github.com/myhdl/myhdl
+* [[SpinalHDL]] https://github.com/SpinalHDL/SpinalHDL
 * [[Verilator]] https://www.veripool.org/projects/verilator/wiki/Intro
 * [[Yosys]] https://github.com/YosysHQ/yosys
