@@ -13,5 +13,6 @@ Many problems in HDL synthesis are NP-hard tasks and are also hard to implement.
 * [[FIRRTL]] https://github.com/freechipsproject/firrtl
 * [[hwt]] https://github.com/Nic30/hwt
 * [[ICARUS Verilog]] https://github.com/steveicarus/iverilog
+* [[MyHdl]] https://github.com/myhdl/myhdl
 * [[Verilator]] https://www.veripool.org/projects/verilator/wiki/Intro
 * [[Yosys]] https://github.com/YosysHQ/yosys
